@@ -1,0 +1,6 @@
+{
+  "name": "Flare Network Validation Node Visualizer",
+  "description": "A 3D simulation of Flare Network validation nodes and FTSO Oracle data flows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
